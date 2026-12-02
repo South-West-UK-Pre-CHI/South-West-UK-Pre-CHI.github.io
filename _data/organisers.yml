@@ -24,7 +24,7 @@
 
 - name: Tim Holland
   image: holland.jpeg
-  role: Programme Chair
+  role: Technical Programme Chair
   affiliation: University of Bristol
   title: PhD Student
   website: https://biglab.co.uk/member/tim-holland/
@@ -32,7 +32,7 @@
 
 - name: Grace Stangroome
   image: stangroome.jpg
-  role: Accessibility & Virtual Chair
+  role: Accessibility and Virtual Chair
   affiliation: University of Bristol
   title: PhD Student
   website: https://www.biglab.co.uk/member/grace-stangroome/
@@ -40,7 +40,7 @@
 
 - name: Sandy Gould
   image: gould.jpg
-  role: DC Chair
+  role: Academic Networking Event Chair
   affiliation: Cardiff University
   title: Academic
   website: https://www.sjjg.uk/
@@ -48,7 +48,7 @@
 
 - name: Rory Clark
   image: clark.jpg
-  role: DC Chair
+  role: Doctoral Consortium Chair
   affiliation: University of Bristol
   title: Postdoc
   website: https://www.biglab.co.uk/member/rory-clark/
@@ -56,7 +56,7 @@
 
 - name: Zhuzhi Fan
   image: fan.jpeg
-  role: Demonstrations Chair
+  role: Demos Chair
   affiliation: University of Bristol
   title: Postdoc
   website: https://biglab.co.uk/member/zhuzhi-fan/
@@ -64,7 +64,7 @@
 
 - name: Fanzhaoyang Lei
   image: lei.jpeg
-  role: Demonstrations Chair
+  role: Posters Chair
   affiliation: University of Bristol
   title: PhD Student
   website: https://research-information.bris.ac.uk/en/persons/fanzhaoyang-lei/
