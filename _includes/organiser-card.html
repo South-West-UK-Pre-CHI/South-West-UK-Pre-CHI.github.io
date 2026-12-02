@@ -27,9 +27,9 @@
         <p class="card-text mb-0 text-body-secondary">
           {% if organiser.title %}
             <span class="text-body-emphasis">{{ organiser.title }}</span>
-          {% endif %}
-          {% if organiser.title and organiser.affiliation %}
-            <span aria-hidden="true">,&nbsp;</span>
+            {%- if organiser.affiliation -%}
+              <span aria-hidden="true">,</span>
+            {% endif %}
           {% endif %}
           {% if organiser.affiliation %}
             <span>{{ organiser.affiliation }}</span>
